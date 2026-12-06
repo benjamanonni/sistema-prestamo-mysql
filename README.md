@@ -93,3 +93,8 @@ Este repositorio forma parte de una evolución en tres etapas:
 ## Estado
 
 Proyecto funcional de práctica, conservado como segunda versión evolutiva del sistema.
+
+
+## Configuración local
+
+La conexión JDBC requiere las variables de entorno `DB_URL`, `DB_USERNAME` y `DB_PASSWORD`. Utilizar únicamente una base de datos de prueba. Las credenciales no deben almacenarse en el repositorio. La ejecución y el esquema local todavía deben verificarse.
